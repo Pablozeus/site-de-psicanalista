@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Psicanálise | Um espaço de escuta</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="claude:search" content="Site de consultório de psicanálise, em tons de areia e verde. O visitante escolhe o que está sentindo, conhece o atendimento, lê textos curtos e agenda pelo WhatsApp.">
+<meta name="description" content="Atendimento psicanalítico presencial e online. Um espaço de escuta, com sigilo e sem julgamentos. Agende uma primeira conversa.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#EAF5FC;--areia:#D3EAF8;--salvia:#06bdf5;--oliva:#0ac3fc;--terra:#f5a905;--texto:#1F2F3B;--ouro:#C9A24B;--btn:#24465E;--btnt:#FFF8E6;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0)}
+body{background:var(--bg);color:var(--texto);font:400 1.05rem/1.7 Manrope,system-ui,sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.1;color:var(--oliva)}
+h1{font-size:clamp(2.7rem,7vw,5rem)}h2{font-size:clamp(2rem,4.5vw,3.1rem);margin-bottom:1.2rem}h2:after{content:"";display:block;width:64px;height:2px;background:var(--ouro);margin-top:.6rem}h3{font-size:1.6rem;margin-bottom:.4rem}
+.w{max-width:1080px;margin:auto;padding:0 24px}section{padding:80px 0}.areia{background:var(--areia)}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:20px 0}nav a{color:var(--texto);text-decoration:none;margin-right:18px}
+nav{border-bottom:1px solid var(--ouro)}
+.marca{font:600 1.5rem 'Cormorant Garamond',serif}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center;padding-top:40px}
+.arco{aspect-ratio:3/4;width:100%;max-width:380px;justify-self:center;border-radius:999px 999px 12px 12px;background:var(--salvia);overflow:hidden;border:3px solid var(--ouro);outline:1px solid var(--ouro);outline-offset:8px}
+.arco img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top}
+p+p{margin-top:1rem}.lead{margin:1.4rem 0 2rem;max-width:34em}
+.btn{display:inline-block;border:2px solid var(--ouro);background:var(--btn);color:var(--btnt);padding:14px 28px;border-radius:40px;text-decoration:none;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}
+.chips button{font:inherit;color:var(--texto);background:var(--bg);border:1px solid var(--terra);border-radius:30px;padding:10px 18px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--btn);color:var(--btnt);border-color:var(--btn)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+#resposta{max-width:36em;min-height:7em}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+ol{padding-left:1.2rem}li{margin-bottom:1rem}
+details{border-top:1px solid var(--ouro);padding:18px 0}summary{cursor:pointer;font-weight:600}details p{margin-top:12px;max-width:40em}
+footer{padding:40px 0 100px;font-size:.9rem}
+.zap{position:fixed;right:16px;bottom:16px;margin-bottom:env(safe-area-inset-bottom,0)}
+@media(max-width:760px){.hero,.duas{grid-template-columns:1fr;gap:32px}.arco{max-width:280px}section{padding:56px 0}}
+</style>
+</head>
+<body>
+<header class="w">
+<nav><span class="marca" data-nome></span><div><a href="#sobre">Sobre</a><a href="#atendimento">Atendimento</a><a href="#textos">Textos</a></div></nav>
+<section class="hero">
+<div><h1>A psicanálise não é para loucos, A psicanálise. é para evitar a loucura</h1>
+<p class="lead">A psicanálise oferece um tempo só seu para falar do que pesa, se repete ou ainda não tem nome. Com sigilo, sem pressa e sem julgamento.</p>
+<a class="btn" data-zap>Agendar primeira conversa</a></div>
+<div class="arco"><img src="Deise.jpeg" alt="Foto de Deise Souza"></div>
+</section>
+</header>
+<main>
+<section class="areia"><div class="w">
+<h2>O que tem pesado por aí?</h2>
+<p>Escolha o que mais se aproxima do seu momento.</p>
+<div class="chips" id="chips"></div>
+<p id="resposta" aria-live="polite">Não é preciso saber explicar. A conversa pode começar justamente pela dúvida.</p>
+<a class="btn" data-zap id="zapSentir">Conversar sobre isso</a>
+</div></section>
+<section id="sobre"><div class="w duas">
+<h2>Escutar antes de responder</h2>
+<div><p>Sou <span data-nome></span>, psicanalista. Meu trabalho é acompanhar você na investigação da própria história, respeitando o seu ritmo.</p>
+<p>Na análise não há receitas prontas. Ao falar livremente, é possível perceber repetições, dar sentido a afetos e encontrar outras formas de se posicionar.</p>
+<p data-formacao></p></div>
+</div></section>
+<section class="areia" id="atendimento"><div class="w duas">
+<div><h2>Como começamos</h2><ol>
+<li><b>Você envia uma mensagem.</b> Combinamos dia e horário.</li>
+<li><b>Fazemos a primeira conversa.</b> Você conta o que quiser e tira dúvidas.</li>
+<li><b>Decidimos juntos.</b> Se fizer sentido, definimos frequência, valor e formato, presencial ou online.</li></ol></div>
+<div><h2>Dúvidas comuns</h2>
+<details><summary>Preciso estar em crise para começar?</summary><p>Não. Curiosidade sobre si, um incômodo persistente ou uma mudança de fase já são bons motivos.</p></details>
+<details><summary>O atendimento online funciona?</summary><p>Sim. Basta um lugar reservado, boa conexão e, de preferência, fones de ouvido.</p></details>
+<details><summary>Quanto tempo dura o processo?</summary><p>Não há prazo fixo. Cada pessoa tem um tempo, e isso é conversado ao longo do caminho.</p></details>
+<details><summary>O que é dito fica em sigilo?</summary><p>O sigilo é um compromisso ético central do trabalho.</p></details></div>
+</div></section>
+<section id="textos"><div class="w">
+<h2>Para ler com calma</h2>
+<details><summary>Por que repetimos o que nos faz mal?</summary><p>Freud chamou de compulsão à repetição a tendência de reviver situações dolorosas sem perceber. Falar sobre elas pode ajudar a reconhecer o roteiro e, aos poucos, escrever outro.</p></details>
+<details><summary>Ansiedade: o que ela tenta dizer?</summary><p>Além de um desconforto a aliviar, a ansiedade pode ser um sinal de conflitos que ainda não encontraram palavras. Sintomas intensos também merecem avaliação médica.</p></details>
+<details><summary>Luto não tem calendário</summary><p>Perder alguém, um vínculo ou um projeto exige um trabalho interno. Comparar o seu tempo com o dos outros costuma aumentar o peso.</p></details>
+</div></section>
+<section class="areia"><div class="w"><h2>Quando você quiser, a escuta está aqui.</h2><a class="btn" data-zap>Agendar pelo WhatsApp</a></div></section>
+</main>
+<footer class="w"><p><b data-nome></b><br><span data-local></span></p><p>Este site não oferece atendimento de urgência. Em sofrimento intenso ou risco, ligue para o CVV (188) ou para o SAMU (192).</p></footer>
+<a class="btn zap" data-zap aria-label="Agendar pelo WhatsApp">WhatsApp</a>
+<script>
+// EDITE AQUI
+const C={nome:"Deise Sousa",whatsapp:"5571992516939",local:"Salvador, Bahia. Atendimento presencial e online."};
+const link=m=>"https://wa.me/"+C.whatsapp+"?text="+encodeURIComponent(m);
+const set=(s,f)=>document.querySelectorAll(s).forEach(f);
+set("[data-nome]",e=>e.textContent=C.nome);
+set("[data-local]",e=>e.textContent=C.local);
+set("[data-formacao]",e=>e.textContent=C.formacao);
+set("[data-zap]",e=>{e.href=link("Olá! Gostaria de agendar uma primeira conversa.");e.target="_blank";e.rel="noopener"});
+const S=[["Ansiedade","A cabeça não desliga e o corpo vive em alerta. Na análise, há espaço para escutar o que está por trás dessa urgência."],
+["Relacionamentos","Os nomes mudam, mas a história parece a mesma. Podemos olhar juntos para o que se repete nos seus vínculos."],
+["Luto ou perdas","Algumas ausências ocupam muito espaço. Aqui você pode falar delas sem precisar parecer forte."],
+["Autocobrança","Nada parece suficiente. Vale perguntar de quem é a voz que exige tanto de você."],
+["Não sei nomear","Um vazio ou um incômodo sem forma também é um começo. As palavras podem vir com o tempo."]];
+S.forEach(([t,r])=>{const b=document.createElement("button");b.textContent=t;b.setAttribute("aria-pressed","false");
+b.onclick=()=>{set("#chips button",x=>x.setAttribute("aria-pressed",x===b));document.getElementById("resposta").textContent=r;document.getElementById("zapSentir").href=link("Olá! Gostaria de conversar sobre: "+t)};
+document.getElementById("chips").append(b)});
+</script>
+</body>
+</html>
