@@ -1,431 +1,370 @@
-# 🌿 Essência | Psicanálise
+# 🌿 Deise Souza | Psicanalista
 
 <div align="center">
 
-**Uma experiência digital que acolhe, conecta e transforma o primeiro contato.**
+**Um espaço de escuta, acolhimento e reflexão.**
 
-Site profissional desenvolvido para psicanalistas, unindo design sofisticado, tecnologia moderna, animações fluidas e estratégias de conversão.
+Website institucional desenvolvido para apresentar o trabalho psicanalítico de forma humanizada, acessível e profissional.
 
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)](https://motion.dev/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+[![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://www.netlify.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pablozeus)
 
-![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-C3A878?style=for-the-badge)
-![License](https://img.shields.io/badge/License-Proprietary-435348?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Online-success?style=for-the-badge)
+![Language](https://img.shields.io/badge/Language-PT--BR-green?style=for-the-badge)
 
-[Visão geral](#-sobre-o-projeto) • [Funcionalidades](#-funcionalidades) • [Tecnologias](#-tecnologias) • [Instalação](#-instalação) • [Autor](#-autor)
+[🌐 Acessar o site](https://deisepsicanalista.netlify.app/) • [Funcionalidades](#-funcionalidades) • [Tecnologias](#-tecnologias) • [Executar projeto](#-como-executar-localmente) • [Autor](#-autor)
 
 </div>
 
 ---
 
-## ✨ Sobre o projeto
+## 📌 Sobre o projeto
 
-**Essência** é uma proposta de plataforma web institucional premium voltada para profissionais da psicanálise que desejam fortalecer sua presença digital, transmitir credibilidade e facilitar o agendamento de atendimentos.
+O website **Deise Souza | Psicanalista** foi desenvolvido com o objetivo de fortalecer a presença digital da profissional, facilitar o contato com potenciais clientes e oferecer informações sobre o atendimento psicanalítico.
 
-O projeto combina uma identidade visual minimalista com princípios de UX/UI Design, acessibilidade, performance e marketing digital ético.
+O projeto apresenta uma comunicação acolhedora, uma estrutura intuitiva e chamadas para ação direcionadas ao agendamento de conversas.
 
-Mais do que uma página institucional, a proposta é construir uma experiência que respeite a individualidade de cada visitante e facilite sua conexão com o profissional.
+Toda a aplicação utiliza tecnologias fundamentais da web, sem frameworks ou bibliotecas obrigatórias de construção de interface.
 
-### Objetivos
+### 🎯 Objetivos do projeto
 
-- Fortalecer a presença digital do profissional.
-- Facilitar o primeiro contato com potenciais clientes.
-- Apresentar informações de forma clara e acolhedora.
-- Incentivar agendamentos pelo WhatsApp.
-- Construir autoridade por meio de conteúdo educativo.
-- Oferecer uma experiência premium em qualquer dispositivo.
-- Criar uma arquitetura facilmente personalizável.
+- Fortalecer a presença digital da profissional.
+- Facilitar o contato com novos clientes.
+- Apresentar a proposta da psicanálise.
+- Divulgar as modalidades de atendimento.
+- Disponibilizar conteúdos informativos.
+- Simplificar o agendamento pelo WhatsApp.
+- Transmitir confiança, acolhimento e profissionalismo.
+- Oferecer uma experiência agradável aos visitantes.
+
+---
+
+## 🌐 Demonstração online
+
+<div align="center">
+
+### [Acessar o projeto publicado](https://deisepsicanalista.netlify.app/)
+
+**Disponível na plataforma Netlify.**
+
+</div>
+
+---
+
+## ✨ Funcionalidades
+
+### 🏠 Página inicial
+
+Apresentação da proposta profissional com uma mensagem central que convida o visitante a conhecer o atendimento e iniciar uma conversa.
+
+### 👩‍💼 Apresentação profissional
+
+Seção dedicada à apresentação da psicanalista, sua abordagem e sua proposta de escuta.
+
+### 💬 Identificação emocional
+
+Conteúdo direcionado às experiências e dificuldades que podem motivar a busca por atendimento.
+
+### 🛋️ Modalidades de atendimento
+
+Apresentação das possibilidades de atendimento:
+
+- Presencial.
+- Online.
+- Primeiro contato.
+- Conversa inicial.
+
+### 📋 Como funciona
+
+Explicação das etapas para iniciar o acompanhamento:
+
+1. Primeiro contato.
+2. Conversa inicial.
+3. Definição do formato de atendimento.
+
+### ❓ Perguntas frequentes
+
+Seção informativa que esclarece dúvidas sobre:
+
+- Início do atendimento.
+- Atendimento online.
+- Duração do processo.
+- Sigilo profissional.
+
+### 📚 Conteúdos informativos
+
+Espaço dedicado a reflexões sobre temas relacionados à psicanálise, como:
+
+- Ansiedade.
+- Luto.
+- Repetição de padrões.
+- Autoconhecimento.
+- Experiências emocionais.
+
+### 📲 Integração com WhatsApp
+
+Chamadas para ação direcionadas ao contato com a profissional, facilitando a comunicação e o agendamento.
+
+### 🔗 Navegação intuitiva
+
+Estrutura organizada para facilitar o acesso às informações e proporcionar uma experiência de navegação simples.
+
+---
+
+## 🛠️ Tecnologias utilizadas
+
+O projeto foi desenvolvido utilizando exclusivamente as tecnologias fundamentais do desenvolvimento web.
+
+<div align="center">
+
+| Tecnologia | Finalidade |
+|---|---|
+| HTML5 | Estruturação e organização do conteúdo |
+| CSS3 | Estilização e identidade visual |
+| JavaScript | Interatividade e comportamento da interface |
+| Netlify | Hospedagem e publicação |
+| Git | Controle de versão |
+| GitHub | Gerenciamento do código-fonte |
+
+</div>
+
+### HTML5
+
+Responsável pela estrutura da aplicação, organização das seções, textos, imagens, links e elementos de navegação.
+
+### CSS3
+
+Responsável pela identidade visual, cores, tipografia, espaçamento, posicionamento e apresentação da interface.
+
+### JavaScript Vanilla
+
+Responsável pelas interações dinâmicas e comportamentos da página, sem a necessidade de frameworks como React, Vue ou Angular.
+
+---
+
+## 🧠 Conceitos de desenvolvimento aplicados
+
+O projeto demonstra a utilização de conceitos fundamentais do desenvolvimento Front-End:
+
+- Estruturação de páginas web.
+- Separação de responsabilidades.
+- Manipulação de elementos HTML.
+- Estilização com CSS.
+- Organização de conteúdo.
+- Interatividade com JavaScript.
+- Integração com serviços externos.
+- Publicação de sites estáticos.
+- Experiência do usuário (UX).
+- Design de interface (UI).
 
 ---
 
 ## 🎨 Identidade visual
 
-A direção criativa é inspirada no minimalismo editorial, na natureza e na arquitetura contemporânea.
+A proposta visual do projeto busca transmitir:
 
-### Paleta de cores
+- Acolhimento.
+- Tranquilidade.
+- Credibilidade.
+- Sensibilidade.
+- Profissionalismo.
+- Clareza.
+- Humanização.
 
-| Cor | Hexadecimal | Aplicação |
-|---|---|---|
-| Off-white | `#FAF8F5` | Fundo principal |
-| Bege areia | `#E8DFD3` | Seções secundárias |
-| Verde sálvia | `#A3B3A0` | Elementos de destaque |
-| Verde oliva | `#435348` | Títulos e identidade |
-| Marrom terroso | `#8C6B57` | Detalhes complementares |
-| Dourado suave | `#C3A878` | Acabamentos premium |
-| Grafite | `#252825` | Textos principais |
-
-### Princípios visuais
-
-- Tipografia editorial elegante.
-- Fotografias com iluminação natural.
-- Formas orgânicas.
-- Composições assimétricas equilibradas.
-- Espaçamento generoso.
-- Microinterações delicadas.
-- Animações com movimentos naturais.
-- Interface minimalista e acolhedora.
-
----
-
-## 🚀 Funcionalidades
-
-### Interface e experiência
-
-- [ ] Landing page institucional premium.
-- [ ] Hero section cinematográfica.
-- [ ] Navegação responsiva.
-- [ ] Apresentação profissional.
-- [ ] Seção de especialidades e temas de atendimento.
-- [ ] Explicação sobre o processo psicanalítico.
-- [ ] Apresentação das modalidades de atendimento.
-- [ ] Perguntas frequentes interativas.
-- [ ] Seção de contato.
-- [ ] Página de política de privacidade.
-- [ ] Página 404 personalizada.
-
-### Animações
-
-- [ ] Scroll Reveal.
-- [ ] Text Reveal.
-- [ ] Parallax suave.
-- [ ] Animações escalonadas.
-- [ ] Image Reveal.
-- [ ] Microinterações.
-- [ ] Transições entre páginas.
-- [ ] Indicador de progresso de leitura.
-- [ ] Animações adaptadas à preferência de redução de movimento.
-
-### Conversão e marketing
-
-- [ ] Integração com WhatsApp.
-- [ ] Botão flutuante de contato.
-- [ ] Chamadas para ação estratégicas.
-- [ ] Mensagem inicial configurável.
-- [ ] Estrutura de blog.
-- [ ] SEO local.
-- [ ] Metadados para compartilhamento.
-- [ ] Eventos de conversão configuráveis.
-
-### Performance e acessibilidade
-
-- [ ] Lazy loading.
-- [ ] Otimização de imagens.
-- [ ] Code splitting.
-- [ ] Navegação por teclado.
-- [ ] Estrutura semântica.
-- [ ] Contraste adequado.
-- [ ] Suporte a leitores de tela.
-- [ ] Otimização para Core Web Vitals.
-
-> As funcionalidades acima representam o roadmap inicial e serão marcadas conforme forem implementadas.
-
----
-
-## 🛠️ Tecnologias
-
-### Core
-
-| Tecnologia | Finalidade |
-|---|---|
-| React | Construção da interface |
-| TypeScript | Tipagem e manutenção |
-| Vite | Ambiente de desenvolvimento e build |
-| Tailwind CSS | Estilização responsiva |
-| Motion / Framer Motion | Animações e transições |
-| React Router | Gerenciamento de rotas |
-| Lucide React | Iconografia |
-| React Helmet Async | Gerenciamento de metadados |
-
-### Ferramentas complementares
-
-- ESLint
-- Git
-- GitHub
-- npm
-- VS Code
-- Netlify ou Vercel
-- Google Search Console
+A interface foi pensada para acompanhar a natureza do serviço apresentado, evitando uma comunicação excessivamente técnica ou impessoal.
 
 ---
 
 ## 📁 Estrutura do projeto
 
-```text
-essencia-psicanalise/
+Por utilizar HTML, CSS e JavaScript puro, o projeto possui uma arquitetura simples, de fácil manutenção e sem processos obrigatórios de compilação.
+
+Uma organização possível para os arquivos é:
+
+```text id="2nr3xh"
+deise-psicanalista/
 │
-├── public/
-│   ├── favicon.svg
-│   ├── robots.txt
-│   └── images/
-│
-├── src/
-│   ├── assets/
-│   │   ├── fonts/
-│   │   └── images/
-│   │
-│   ├── components/
-│   │   ├── animations/
-│   │   ├── layout/
-│   │   ├── sections/
-│   │   └── ui/
-│   │
-│   ├── data/
-│   │   ├── articles.ts
-│   │   ├── faq.ts
-│   │   └── professional.ts
-│   │
-│   ├── hooks/
-│   ├── pages/
-│   ├── styles/
-│   ├── utils/
-│   │
-│   ├── App.tsx
-│   └── main.tsx
-│
-├── .gitignore
 ├── index.html
-├── package.json
-├── tsconfig.json
-├── vite.config.ts
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+├── assets/
+│   ├── images/
+│   └── icons/
+│
 └── README.md
 ```
 
+A organização pode variar conforme os nomes e diretórios efetivamente utilizados no repositório.
+
 ---
 
-## ⚙️ Instalação
+## 🚀 Como executar localmente
 
 ### Pré-requisitos
 
-- Node.js em versão compatível com o projeto.
-- npm.
-- Git.
+- Navegador web atualizado.
+- Visual Studio Code ou outro editor de código.
+- Git, caso deseje clonar o repositório.
 
-### 1. Clone o repositório
+Não é necessário instalar React, Node.js, npm ou executar processos de build para visualizar a versão estática.
 
-```bash
-git clone https://github.com/Pablozeus/essencia-psicanalise.git
+### 1️⃣ Clone o repositório
+
+```bash id="p1c1za"
+git clone <URL-DO-SEU-REPOSITORIO>
 ```
 
-### 2. Acesse a pasta
+### 2️⃣ Acesse a pasta do projeto
 
-```bash
-cd essencia-psicanalise
+```bash id="xgl5ne"
+cd deise-psicanalista
 ```
 
-### 3. Instale as dependências
+### 3️⃣ Abra o projeto no VS Code
 
-```bash
-npm install
+```bash id="u8apf6"
+code .
 ```
 
-### 4. Execute o projeto
+### 4️⃣ Execute o projeto
 
-```bash
-npm run dev
+Você pode abrir diretamente o arquivo:
+
+```text id="tv4j3m"
+index.html
 ```
 
-Acesse o endereço exibido no terminal, normalmente:
+Ou utilizar a extensão **Live Server** no VS Code.
 
-```text
-http://localhost:5173
-```
+Com o Live Server, o endereço normalmente será semelhante a:
 
-### 5. Gere a versão de produção
-
-```bash
-npm run build
-```
-
-### 6. Visualize o build
-
-```bash
-npm run preview
+```text id="53syap"
+http://127.0.0.1:5500/
 ```
 
 ---
 
-## 📲 Integração com WhatsApp
+## 📦 Dependências
 
-As informações do profissional podem ser centralizadas em um arquivo de configuração.
+O projeto não exige a instalação de frameworks Front-End ou gerenciadores de pacotes para sua execução básica.
 
-```typescript
-export const professionalConfig = {
-  name: "Nome do profissional",
-  whatsapp: "5500000000000",
-  email: "contato@exemplo.com",
-  instagram: "https://instagram.com/",
-  city: "Salvador - BA",
-
-  attendance: {
-    online: true,
-    presencial: false,
-  },
-
-  initialMessage:
-    "Olá! Gostaria de conhecer melhor seu atendimento psicanalítico e receber informações sobre o agendamento.",
-};
-```
-
-Exemplo de função para gerar o link:
-
-```typescript
-export function generateWhatsAppLink(
-  phone: string,
-  message: string
-): string {
-  return `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
-}
-```
-
-Antes de publicar, substitua os dados de exemplo pelas informações reais do profissional.
+Isso proporciona uma estrutura simples, com poucos requisitos de execução e fácil publicação como website estático.
 
 ---
 
-## 🔍 SEO
+## ☁️ Hospedagem
 
-O projeto será estruturado para facilitar a indexação nos mecanismos de pesquisa.
+O projeto está publicado utilizando a plataforma **Netlify**, que permite a hospedagem e distribuição de aplicações web estáticas.
 
-### Otimizações previstas
-
-- Meta title personalizado.
-- Meta description.
-- Open Graph.
-- Canonical URLs.
-- Sitemap XML.
-- Robots.txt.
-- URLs amigáveis.
-- Imagens otimizadas.
-- Dados estruturados.
-- Links internos.
-- SEO local.
-- Compatibilidade mobile.
-
-### Exemplos de termos estratégicos
-
-- Psicanalista em Salvador.
-- Psicanálise online.
-- Atendimento psicanalítico.
-- Consulta com psicanalista.
-- Atendimento psicanalítico presencial.
-
-> Os resultados orgânicos dependem de diversos fatores e não são garantidos. Para SEO mais robusto, poderá ser utilizada geração estática ou renderização no servidor.
-
----
-
-## 🔐 Privacidade e ética profissional
-
-O projeto adota princípios de comunicação responsável e respeito à privacidade.
-
-- Não utilizar depoimentos fictícios.
-- Não criar credenciais profissionais falsas.
-- Não prometer resultados terapêuticos garantidos.
-- Não solicitar informações clínicas desnecessárias.
-- Não utilizar gatilhos de medo ou escassez artificial.
-- Utilizar somente informações aprovadas pelo profissional.
-- Considerar as normas éticas aplicáveis.
-- Respeitar a legislação brasileira de proteção de dados.
-
-O site tem finalidade institucional e informativa e não substitui serviços de emergência.
-
----
-
-## 📱 Responsividade
-
-A interface será adaptada para diferentes resoluções:
-
-| Dispositivo | Suporte planejado |
-|---|---|
-| Smartphones | Interface otimizada |
-| Tablets | Layout adaptativo |
-| Notebooks | Experiência completa |
-| Desktop Full HD | Experiência premium |
-| Monitores ultrawide | Conteúdo centralizado |
-
----
-
-## 🗺️ Roadmap
-
-### Fase 01 | Fundação
-
-- [ ] Configuração do ambiente.
-- [ ] Definição do design system.
-- [ ] Estrutura de componentes.
-- [ ] Identidade visual.
-- [ ] Responsividade inicial.
-
-### Fase 02 | Experiência
-
-- [ ] Desenvolvimento da landing page.
-- [ ] Animações premium.
-- [ ] Integração com WhatsApp.
-- [ ] Seções institucionais.
-- [ ] FAQ interativo.
-
-### Fase 03 | Crescimento
-
-- [ ] Estrutura de blog.
-- [ ] SEO técnico.
-- [ ] Otimização de performance.
-- [ ] Acessibilidade.
-- [ ] Analytics configurável.
-
-### Fase 04 | Publicação
-
-- [ ] Testes finais.
-- [ ] Revisão de conteúdo.
-- [ ] Deploy.
-- [ ] Configuração de domínio.
-- [ ] Indexação no Google.
-
----
-
-## ☁️ Deploy
-
-O projeto poderá ser publicado nas seguintes plataformas:
-
-- [Netlify](https://www.netlify.com/)
-- [Vercel](https://vercel.com/)
-
-### Configuração básica para Netlify
+### Configuração básica de deploy
 
 | Configuração | Valor |
 |---|---|
-| Build command | `npm run build` |
-| Publish directory | `dist` |
-| Node version | Compatível com o projeto |
+| Plataforma | Netlify |
+| Tipo de projeto | Website estático |
+| Build command | Não necessário para arquivos estáticos simples |
+| Publish directory | Pasta que contém o `index.html` |
+| Domínio | Subdomínio Netlify |
 
-Para aplicações com React Router e renderização no cliente, configure o redirecionamento de rotas.
+### Link de produção
 
-Arquivo `public/_redirects`:
+🔗 https://deisepsicanalista.netlify.app/
 
-```text
-/* /index.html 200
+---
+
+## 📈 Estratégia de presença digital
+
+O desenvolvimento do site foi orientado para facilitar a apresentação profissional e a comunicação com potenciais clientes.
+
+### Jornada do visitante
+
+```text id="1u9c76"
+Conhecimento do site
+         │
+         ▼
+Conexão com a mensagem
+         │
+         ▼
+Conhecimento da profissional
+         │
+         ▼
+Entendimento do atendimento
+         │
+         ▼
+Contato pelo WhatsApp
 ```
 
----
+### Estratégias de conversão
 
-## 💡 Visão do produto
+- Chamadas para ação.
+- Comunicação humanizada.
+- Apresentação profissional.
+- Conteúdo informativo.
+- Facilidade de contato.
+- Explicação do processo de atendimento.
 
-O Essência também poderá evoluir para uma solução digital personalizável destinada a diferentes profissionais de atendimento individual.
-
-Possíveis evoluções:
-
-- Painel administrativo.
-- Gerenciamento de conteúdo.
-- Agendamento integrado.
-- Personalização de identidade visual.
-- Configuração simplificada de SEO.
-- Gerenciamento de contatos.
-- Templates personalizados.
-
-Essas funcionalidades são possibilidades futuras e não fazem parte do MVP inicial.
+O objetivo é facilitar o primeiro contato, sem garantir resultados comerciais específicos.
 
 ---
 
-## 👨‍💻 Autor
+## 🔒 Privacidade e responsabilidade
+
+O projeto possui caráter institucional e informativo.
+
+A comunicação deve respeitar a privacidade dos visitantes e a atuação profissional da psicanalista.
+
+O website não substitui serviços de urgência ou emergência.
+
+---
+
+## 🔮 Melhorias futuras
+
+Possíveis evoluções do projeto:
+
+- [ ] Otimização avançada para SEO.
+- [ ] Configuração do Google Search Console.
+- [ ] Metadados Open Graph.
+- [ ] Sitemap XML.
+- [ ] Domínio personalizado.
+- [ ] Blog com páginas individuais.
+- [ ] Otimização de imagens.
+- [ ] Melhorias de acessibilidade.
+- [ ] Novas animações e microinterações.
+- [ ] Otimização de performance.
+- [ ] Painel simplificado de gerenciamento de conteúdo.
+- [ ] Sistema de agendamento online.
+
+Essas melhorias representam possibilidades de evolução, não funcionalidades já implementadas.
+
+---
+
+## 💻 Aprendizados
+
+Este projeto representa a aplicação prática de conhecimentos em desenvolvimento Front-End utilizando as tecnologias nativas da web.
+
+O desenvolvimento demonstra que é possível construir uma presença digital profissional utilizando HTML, CSS e JavaScript, sem depender de frameworks complexos.
+
+Entre os principais pontos trabalhados estão:
+
+- Construção de interfaces.
+- Organização de informações.
+- Experiência do usuário.
+- Desenvolvimento de páginas institucionais.
+- Comunicação visual.
+- Integração de recursos externos.
+- Hospedagem de aplicações estáticas.
+
+---
+
+## 👨‍💻 Desenvolvedor
 
 <div align="center">
 
@@ -433,7 +372,7 @@ Essas funcionalidades são possibilidades futuras e não fazem parte do MVP inic
 
 **Full Stack Developer**
 
-Desenvolvimento de aplicações modernas, interfaces profissionais e soluções digitais escaláveis.
+Desenvolvimento de websites, aplicações web e soluções digitais.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-PabloWorks-C3A878?style=for-the-badge)](https://pabloworks.netlify.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-Pablozeus-181717?style=for-the-badge&logo=github)](https://github.com/Pablozeus)
@@ -442,22 +381,22 @@ Desenvolvimento de aplicações modernas, interfaces profissionais e soluções 
 
 ---
 
-## 📄 Licença
+## 📄 Direitos autorais
 
 Copyright © 2026 Pablo Guilherme.
 
-Todos os direitos reservados.
+Projeto desenvolvido para fins profissionais.
 
-O código-fonte e os materiais deste projeto não poderão ser copiados, redistribuídos ou utilizados comercialmente sem autorização prévia do autor.
+O conteúdo, a identidade e as informações referentes à profissional devem ser utilizados mediante autorização.
 
 ---
 
 <div align="center">
 
-**ESSÊNCIA**
+**Desenvolvido por PabloWorks.**
 
-*Tecnologia, sensibilidade e design em harmonia.*
+*Transformando ideias em experiências digitais.*
 
-Desenvolvido por PabloWorks.
+[![Made with HTML CSS JS](https://img.shields.io/badge/Made%20with-HTML%20%7C%20CSS%20%7C%20JS-435348?style=for-the-badge)](https://developer.mozilla.org/)
 
 </div>
